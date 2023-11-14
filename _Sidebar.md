@@ -5,7 +5,7 @@
 
 ### 🤝 팀 문화
 
-- [🤝 Ground Rules](https://github.com/boostcampwm2023/web13_Boarlog/wiki/Ground-Rules)
+- [🏝️ Ground Rules](https://github.com/boostcampwm2023/web13_Boarlog/wiki/Ground-Rules)
 - [🌳 Git Branch, Commmit 컨벤션](https://github.com/boostcampwm2023/web13_Boarlog/wiki/Git-Branch,-Commmit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [⌨️ Issue Template](https://github.com/boostcampwm2023/web13_Boarlog/wiki/Issue-Template)
 - [📜 PR Template](https://github.com/boostcampwm2023/web13_Boarlog/wiki/PR-Template)
@@ -14,4 +14,5 @@
 
 ### 🌞 데일리 스크럼
 
-- [Week 1 Daily Scrum](https://github.com/boostcampwm2023/web13_Boarlog/wiki/Week-1-Daily-Scrum).
+- [📔 Week 1 Daily Scrum](https://github.com/boostcampwm2023/web13_Boarlog/wiki/Week-1-Daily-Scrum)
+- [📔 Week 2 Daily Scrum](https://github.com/boostcampwm2023/web13_Boarlog/wiki/Week-2-Daily-Scrum)
