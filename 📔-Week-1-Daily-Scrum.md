@@ -1,6 +1,6 @@
 <details>
 
-<summary><h2> Day 2: 2023.11.07</h2></summary>
+<summary><h2> 📌 Day 2: 2023.11.07</h2></summary>
 
 ### 어제 한 일 + 오늘의 TMI
 
@@ -52,7 +52,7 @@
 
 <details>
 
-<summary><h2> Day 3: 2023.11.08</h2></summary>
+<summary><h2> 📌 Day 3: 2023.11.08</h2></summary>
 
 ### 어제 한 일 + 오늘의 TMI
 
@@ -98,7 +98,7 @@
 
 <details>
 
-<summary><h2> Day 4: 2023.11.09</h2></summary>
+<summary><h2> 📌 Day 4: 2023.11.09</h2></summary>
 
 ### 어제 한 일 + 오늘의 TMI
 
@@ -143,7 +143,7 @@
 </details>
 
 <details>
-<summary><h2> Day 5: 2023.11.10</h2></summary>
+<summary><h2> 📌 Day 5: 2023.11.10</h2></summary>
 
 `이현종`
 
