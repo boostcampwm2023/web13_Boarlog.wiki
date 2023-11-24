@@ -51,6 +51,7 @@
 
 <details>
 <summary><h2> 📌 Day 12: 2023.11.21</h2></summary>
+
 ### 어제 한 일 + 오늘의 TMI
 
 ---
