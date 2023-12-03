@@ -17,3 +17,4 @@
 - [📔 Week 1 Daily Scrum](https://github.com/boostcampwm2023/web13_Boarlog/wiki/📔-Week-1-Daily-Scrum)
 - [📔 Week 2 Daily Scrum](https://github.com/boostcampwm2023/web13_Boarlog/wiki/📔-Week-2-Daily-Scrum)
 - [📔 Week 3 Daily Scrum](https://github.com/boostcampwm2023/web13_Boarlog/wiki/📔-Week-3-Daily-Scrum)
+- [📔 Week 4 Daily Scrum](https://github.com/boostcampwm2023/web13_Boarlog/wiki/📔-Week-4-Daily-Scrum)
