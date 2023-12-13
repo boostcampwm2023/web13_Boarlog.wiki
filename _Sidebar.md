@@ -1,5 +1,8 @@
 ### 🙂 BoarLog
 - [🏠 Home](https://github.com/boostcampwm2023/web13_Boarlog/wiki)
+- [🦕 Notion](https://weak-sugar-603.notion.site/Boarlog-7780e03d7e9847b89fdf9f926036987b?pvs=4)
+- [🎨 Wireframe & Design]()
+- [🧠 BrainStorming]()
 
 --- 
 
