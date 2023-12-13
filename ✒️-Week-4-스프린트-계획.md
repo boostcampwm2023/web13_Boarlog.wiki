@@ -1,7 +1,6 @@
 <summary><h2> 📌 Week4: 2023.11.27~2023.12.01</h2></summary>
 
 <h2>개인별 목표</h2>
-<hr>
 <blockquote>
 <p><strong>금주에 시도해보고 싶은 개인별 목표를 간단하게 기록해보세요!</strong></p>
 </blockquote>
@@ -26,7 +25,7 @@
 <li>프론트엔드랑 잘 협업하기</li>
 </ul>
 <h2>이번 주 목표</h2>
-<hr>
+
 <ul>
 <li>음성 브로드캐스팅 완성</li>
 <li>구글 로그인</li>
@@ -64,7 +63,7 @@
 </ul>
 <p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/723e7c7c-c780-4707-9ad4-d9fe7acd097c/ca46751f-d5a6-444a-beac-6aa071e3054a/Untitled.png" alt="Untitled"></p>
 <h2>요일 별 계획</h2>
-<hr>
+
 <p><code>**월요일**</code></p>
 
 담당자 | 테스크 설명
