@@ -237,4 +237,6 @@
 <details>
 <summary><h2> 📌 Day 25: 2023.12.08</h2></summary>
 
+~~생략~~
+
 </details>
