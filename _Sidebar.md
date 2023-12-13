@@ -21,4 +21,4 @@
 - [📔 Week 5 Daily Scrum](https://github.com/boostcampwm2023/web13_Boarlog/wiki/📔-Week-5-Daily-Scrum)
 
 ### 📖 주간 스프린트 계획
-- [주간 스프린트 계획](https://github.com/boostcampwm2023/web13_Boarlog/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- [✒️ 주간 스프린트 계획](https://github.com/boostcampwm2023/web13_Boarlog/wiki/%E2%9C%92%EF%B8%8F-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
