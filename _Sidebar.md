@@ -14,6 +14,17 @@
 
 ---
 
+### 🥁 주간 회고
+
+- [📌 Week 1 개인 회고]()
+- [📌 Week 2 개인 회고]()
+- [📌 Week 3 개인 회고]()
+- [📌 Week 4 개인 회고]()
+- [📌 Week 5 개인 회고]()
+- [📌 Week 6 개인 회고]()
+
+---
+
 ### 🌞 데일리 스크럼
 
 - [📔 Week 1 Daily Scrum](https://github.com/boostcampwm2023/web13_Boarlog/wiki/📔-Week-1-Daily-Scrum)
