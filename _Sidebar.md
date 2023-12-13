@@ -27,7 +27,7 @@
 
 - [📍 Week 1 팀 회고](https://github.com/boostcampwm2023/web13_Boarlog/wiki/%F0%9F%93%8D-Week-1-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 - [📍 Week 2 팀 회고](https://github.com/boostcampwm2023/web13_Boarlog/wiki/%F0%9F%93%8D-Week-2-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
-- [📍 Week 3 팀 회고]()
+- [📍 Week 3 팀 회고](https://github.com/boostcampwm2023/web13_Boarlog/wiki/%F0%9F%93%8D-Week-3-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 - [📍 Week 4 팀 회고]()
 
 ---
