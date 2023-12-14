@@ -72,7 +72,9 @@
 <table align=center>
 <tr>
   <td>
-![강의실 입장 및 강의 내용 확인](https://github.com/boostcampwm2023/web13_Boarlog/assets/79556112/ccc8bd82-e1c0-4206-ba52-0dc32f1245b3)
+
+
+![강의실 입장 및 강의 내용 확인](https://github.com/boostcampwm2023/web13_Boarlog/assets/79556112/a2f24314-7687-4eba-ae2b-171ec388debb)
 
 	  
   </td>
