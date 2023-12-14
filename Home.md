@@ -43,10 +43,14 @@
 <table align=center>
 <tr>
   <td>
-	  <video src="https://github.com/boostcampwm2023/web13_Boarlog/assets/86391351/4c24d511-7914-4d2e-aafc-303568c015f4" />
+	  
+![강의 생성](https://github.com/boostcampwm2023/web13_Boarlog/assets/79556112/a70bdbbf-0c70-400e-9388-904e9f417ee8)
+
   </td>
   <td>
-	  <video src="https://github.com/boostcampwm2023/web13_Boarlog/assets/86391351/1e9d5624-71ad-46d3-801f-c0a74317807d" />
+	  
+![화이트보드 편집](https://github.com/boostcampwm2023/web13_Boarlog/assets/79556112/bfa4676c-32d8-4852-b5c9-a4514e34ca30)
+
   </td>
 </tr>
 <tr>
@@ -68,10 +72,14 @@
 <table align=center>
 <tr>
   <td>
-	  <video src="https://github.com/boostcampwm2023/web13_Boarlog/assets/86391351/0e75f788-510b-4ed6-9906-b7349c8092fb" />
+![강의실 입장 및 강의 내용 확인](https://github.com/boostcampwm2023/web13_Boarlog/assets/79556112/ccc8bd82-e1c0-4206-ba52-0dc32f1245b3)
+
+	  
   </td>
   <td>
-	  <video src="https://github.com/boostcampwm2023/web13_Boarlog/assets/86391351/ea59d6f4-b6d3-4f28-9d48-ff12dad66d3b" />
+	
+![스피커 설정 및 질문하기](https://github.com/boostcampwm2023/web13_Boarlog/assets/79556112/2b6092b8-5aca-4624-86d3-bfde75d5fd82)
+
   </td>
 </tr>
 <tr>
@@ -93,17 +101,23 @@
 <table align=center>
 <tr>
   <td>
-	  <video src="https://github.com/boostcampwm2023/web13_Boarlog/assets/54176384/67162997-fe6d-4fdc-b672-dbe8dcdebd02" />
+	  
+![참여한 강의 리스트 확인](https://github.com/boostcampwm2023/web13_Boarlog/assets/79556112/985af30a-aec1-45ca-9066-76bf376a0eff)
+
+
   </td>
-  <td>
-	  <video src="https://github.com/boostcampwm2023/web13_Boarlog/assets/54176384/e679fc19-d9a8-4899-a274-b1f1a81c5c8c" />
+<td>
+	  
+![강의 다시보기 - 편집](https://github.com/boostcampwm2023/web13_Boarlog/assets/79556112/0dea2969-5f73-4077-9b63-4240ba99da04)
+
+
   </td>
 </tr>
 <tr>
   <td>
     <p align=center>참여한 강의 내역 확인</p>
   </td>
-  <td>
+<td>
     <p align=center>강의 다시보기</p>
   </td>
 </tr>
