@@ -1,6 +1,6 @@
 ### 🙂 BoarLog
 - [🏠 Home](https://github.com/boostcampwm2023/web13_Boarlog/wiki)
-- [🦕 Notion](https://weak-sugar-603.notion.site/Boarlog-7780e03d7e9847b89fdf9f926036987b?pvs=4)
+- [🦕 Notion](https://boarlog.notion.site/)
 - [🎨 Wireframe & Design](https://www.figma.com/file/1wp3yrrwOU6M7y7v5WOXet/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%95%88?type=design&node-id=33%3A8035&mode=design&t=4KpjIHeZ3Fcaj6tx-1)
 - [🧠 BrainStorming](https://www.figma.com/file/GasK4HadQ8xLiUSyP5MMCG/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D?type=whiteboard&node-id=0%3A1&t=9vQMTFH7bazrIsW1-1)
 
